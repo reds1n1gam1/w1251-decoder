@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "chardet": "^2.1.0",
+    "fs-extra": "^11.3.2",
+    "iconv-lite": "^0.7.0"
+  }
+}
